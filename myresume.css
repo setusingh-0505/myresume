@@ -1,0 +1,71 @@
+*{
+margin: 0;
+padding: 0;
+ box-sizing: border-box;
+}
+.main_container{
+    padding: 20px;
+    background-color: azure;
+    /* background-color: cadetblue; */
+        grid-template-columns: repeat(auto-fit,minmax(100px,650px));
+
+}
+.name_container{
+    text-align: center;
+   margin-top: 10px;
+   margin-bottom: 60px;
+}
+.education_section{
+    margin-bottom: 3rem;
+    
+}
+.education{
+   color: blue;
+   margin-bottom: 1rem;
+   /* background-color: burlywood; */
+  
+}
+.college{
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 20px;
+}
+.college_marks{
+    margin-left: 22.13rem;
+}
+.intermediate{
+ display: flex;
+    flex-direction: row;
+    margin-bottom: 20px;
+}
+.intermediate_marks{
+margin-left: 51.7rem;
+}
+.matrix{
+ display: flex;
+flex-direction: row; 
+margin-bottom: 20px; 
+}
+.matrix_marks{
+    margin-left: 40rem;
+}
+.technical{
+   color: blue;
+   margin-bottom: 1rem;
+}
+.TECHNICAL_section{
+  margin-bottom: 3rem;
+}
+.TECHNICAL_section p{
+     margin-bottom: 5px;
+}
+.PROJECTS_section{
+    margin-bottom: 3rem;
+}
+.PROJECTS_section .project{
+ color: blue;
+ margin-bottom: 1rem;
+}
+.PROJECTS_section p{
+    margin-bottom: 5px;
+}
